@@ -1,0 +1,163 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--light-black);
+  background-image: none;
+  padding-top: 2rem;
+  padding-bottom: 6rem;
+  position: relative;
+}
+
+/* ================= SUCCESS MESSAGE ================= */
+
+.contact__success-msg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  min-height: 420px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.contact__success-msg h2 {
+  color: var(--green);
+  font-family: var(--poppins-font);
+  font-size: 1.6rem;
+}
+
+/* ================= LOADER ================= */
+
+.contact-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-height: 420px;
+  padding: 2rem;
+}
+
+.contact-loader h2 {
+  font-size: 2rem;
+  font-family: var(--poppins-font);
+  color: var(--white);
+}
+
+/* ================= FORM ================= */
+
+.contact form {
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin: 2rem auto;
+}
+
+.contact form h2 {
+  color: var(--white);
+  font-family: var(--poppins-font);
+  font-size: 2rem;
+}
+
+/* ===== INPUT FIX ===== */
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #444;
+  background-color: #111;
+  color: #fff;
+  font-family: var(--poppins-font);
+  box-sizing: border-box;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #aaa;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: var(--yellow);
+  outline: none;
+}
+
+.contact textarea {
+  resize: none;
+  min-height: 140px;
+}
+
+/* ================= COVER IMAGE ================= */
+
+.contact__cover {
+  background-image: url("./img-one.jpeg");
+  background-position: center;
+  background-size: cover;
+  height: 14rem;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 2rem;
+}
+
+/* ================= TEXT SECTION ================= */
+
+.contact__inner {
+  background-color: var(--yellow);
+  padding: 3rem 2rem;
+  text-align: left;
+  color: var(--white);
+  margin-top: 2rem;
+}
+
+.contact__inner p {
+  max-width: 700px;
+}
+
+.contact__inner h3 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* ================= ERRORS ================= */
+
+.input-validation-error {
+  font-family: var(--poppins-font);
+  color: var(--pizza-red);
+  font-size: 0.9rem;
+  margin-top: -6px;
+}
+
+/* ================= BUTTON EFFECT ================= */
+
+.contact .active-button-style {
+  transition: all ease-in-out 0.3s;
+}
+
+.contact .active-button-style:hover {
+  border-color: var(--white);
+  background-color: transparent;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media screen and (min-width: 700px) {
+  .contact form {
+    width: 70%;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .contact__cover {
+    position: absolute;
+    width: 28%;
+    height: 30%;
+    transform: translate(90%, 40%);
+    top: 30%;
+    right: 35%;
+    border: 2px solid var(--yellow);
+  }
+}
